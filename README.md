@@ -10,11 +10,13 @@ This project presents an end-to-end analytics solution developed using Python, S
 
 ### Project Overview
 
-![Project Overview](screenshots/project_overview.png)
+<img width="1412" height="786" alt="project_overview" src="https://github.com/user-attachments/assets/c01b4e23-52bc-45a2-854a-68e9cb1986f2" />
+
 
 ### Executive Dashboard
 
-![Executive Dashboard](screenshots/executive_dashboard.png)
+<img width="1402" height="791" alt="executive_dashboard" src="https://github.com/user-attachments/assets/ae76da9e-bb33-4fa4-b706-48b940c5c386" />
+
 
 ## Business Problem
 

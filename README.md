@@ -1,2 +1,87 @@
-# Air-Cargo-Operations-Analytics
-End-to-end air cargo analytics project using Python, SQL Server, Power BI, Power Query and DAX.
+# Air Cargo Operations Analytics
+
+## Project Overview
+
+Air cargo operations generate thousands of shipment events across different operational stages. Delays, bottlenecks, and poor data quality can affect delivery performance, increase operational costs, and reduce customer satisfaction.
+
+This project presents an end-to-end analytics solution developed using Python, SQL Server, and Power BI. The dashboard helps monitor cargo activity, identify delay patterns, evaluate on-time performance, and track shipment data quality.
+
+## Dashboard Preview
+
+### Project Overview
+
+![Project Overview](screenshots/project_overview.png)
+
+### Executive Dashboard
+
+![Executive Dashboard](screenshots/executive_dashboard.png)
+
+## Business Problem
+
+Cargo operations teams need a clear and centralized way to monitor shipment performance. Without an interactive reporting solution, it can be difficult to identify operational delays, compare shipment stages, and determine which events require immediate attention.
+
+The goal of this project was to transform raw cargo event data into clear and actionable business insights.
+
+## Main Business Questions
+
+- How many shipments and cargo events are being processed?
+- What is the overall on-time performance?
+- Which shipment stages experience the highest delays?
+- Which cargo events contribute most to operational bottlenecks?
+- What percentage of shipment records meet data-quality standards?
+- Which operational areas require immediate attention?
+
+## Tools and Technologies
+
+- Python
+- SQL Server
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modeling
+
+## Project Workflow
+
+1. Cleaned and prepared the raw data using Python.
+2. Loaded the processed data into SQL Server.
+3. Created SQL tables and analytical views.
+4. Connected SQL Server to Power BI.
+5. Built a data model and relationships.
+6. Created DAX measures for business KPIs.
+7. Designed an interactive executive dashboard.
+8. Added slicers, filters, and report tooltips.
+
+## Key Performance Indicators
+
+- Total Shipments
+- Total Cargo Events
+- On-Time Performance
+- Median Delay
+- Data Quality Score
+
+## Dashboard Features
+
+- Executive KPI overview
+- Cargo event analysis by stage
+- On-time versus delayed event analysis
+- Average delay analysis
+- Top delay-causing events
+- Shipment data-quality monitoring
+- Interactive slicers and report tooltips
+
+## Key Insights
+
+- The dashboard processed 3,942 unique shipments and 56,082 cargo events.
+- Overall on-time performance was approximately 63.9%.
+- Delays varied across operational stages and cargo event types.
+- Certain events contributed more significantly to operational delays.
+- The shipment-quality assessment showed that the available records passed the defined data-quality checks.
+
+## Repository Structure
+
+```text
+data/            Raw or sample dataset
+python/          Python data-cleaning scripts
+sql/             SQL database, table, and view scripts
+screenshots/     Dashboard and project-overview images
+documentation/   Project documentation

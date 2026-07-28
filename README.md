@@ -79,11 +79,22 @@ The goal of this project was to transform raw cargo event data into clear and ac
 - Certain events contributed more significantly to operational delays.
 - The shipment-quality assessment showed that the available records passed the defined data-quality checks.
 
-## Repository Structure
+## Repository Contents
 
-```text
-data/            Raw or sample dataset
-python/          Python data-cleaning scripts
-sql/             SQL database, table, and view scripts
-screenshots/     Dashboard and project-overview images
-documentation/   Project documentation
+📊 **Power BI Dashboard**
+- Air_Cargo_Operations_Analytics.pbix
+
+🎥 **Dashboard Demo**
+- Air_Cargo_Operations_Analytics_Demo.mp4
+
+🐍 **Python**
+- data_cleaning.py
+- Data preprocessing and transformation scripts
+
+🗄️ **SQL Scripts**
+- Database creation
+- Table creation
+- SQL views for reporting and analytics
+
+📁 **Dataset**
+- Cargo operations dataset used for analysis
